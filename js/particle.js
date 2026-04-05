@@ -265,7 +265,7 @@ var ParticlePool = (function() {
     try {
       context.save();
       // draw name directly inside the canvas (no external DOM text)
-      var name = 'Ngọc Ánh';
+      var name = 'Cẩm Vân';
       // responsive font size based on canvas size
       var fontSize = Math.floor(Math.min(canvas.width, canvas.height) / 8);
       context.font = 'bold ' + fontSize + 'px Montserrat, sans-serif';
